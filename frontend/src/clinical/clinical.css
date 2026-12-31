@@ -1,0 +1,104 @@
+.clinical-workspace .panel {
+  background: #fff;
+  border: 1px solid #e0e8f2;
+  border-radius: 10px;
+  padding: 24px;
+  margin-bottom: 24px;
+  min-width: 0;
+}
+.clinical-workspace .panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.clinical-workspace .panel-heading h2 {
+  font-size: 1.25rem;
+  margin: 0;
+}
+.clinical-workspace .catalog-layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.8fr) minmax(0, 1.8fr);
+  align-items: start;
+  gap: 24px;
+}
+.clinical-workspace .clinic-table th,
+.clinical-workspace .clinic-table td {
+  padding: 16px 12px;
+}
+.clinical-workspace .form-block {
+  padding: 20px;
+  border: 1px solid #e0e8f2;
+  border-radius: 8px;
+  margin-bottom: 18px;
+}
+.clinical-workspace .patient-banner,
+.clinical-workspace .form-actions,
+.clinical-workspace .record-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin: 20px 0;
+}
+.clinical-workspace .patient-banner {
+  padding: 20px;
+  background: #e7f1ff;
+  border-radius: 8px;
+}
+.clinical-workspace .record-tabs button {
+  border: 1px solid #d4e0ee;
+  border-radius: 6px;
+  background: #fff;
+  padding: 10px 16px;
+}
+.clinical-workspace .record-tabs button.active {
+  background: #086be6;
+  color: #fff;
+}
+.clinical-workspace .treatment-list {
+  display: grid;
+  gap: 12px;
+}
+.clinical-workspace .treatment-choice {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid #e0e8f2;
+  border-radius: 6px;
+}
+.clinical-workspace .treatment-choice small {
+  margin-left: auto;
+}
+.clinical-workspace .notes {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.clinical-workspace .status {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+}
+.clinical-workspace .status.green {
+  background: #e0f4eb;
+  color: #156953;
+}
+.clinical-workspace .status.yellow {
+  background: #fff3d3;
+  color: #865b08;
+}
+.clinical-workspace .status.red {
+  background: #fce8ee;
+  color: #a03055;
+}
+.clinic-sidebar {
+  overflow-y: auto;
+}
+@media (max-width: 1100px) {
+  .clinical-workspace .catalog-layout {
+    grid-template-columns: 1fr;
+  }
+}

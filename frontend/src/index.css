@@ -1,0 +1,91 @@
+:root {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #21354e;
+  background: #f5f8fc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+body {
+  margin: 0;
+  min-width: 320px;
+  color: #21354e;
+  font-size: 1rem;
+}
+a {
+  color: #0873ec;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #68b4ff;
+  outline-offset: 3px;
+}
+.btn {
+  font-weight: 600;
+  padding: 0.65rem 1.1rem;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  white-space: nowrap;
+}
+.btn-sm {
+  padding: 0.4rem 0.7rem;
+  font-size: 0.875rem;
+}
+.btn-primary {
+  --bs-btn-bg: #086be6;
+  --bs-btn-border-color: #086be6;
+  --bs-btn-hover-bg: #075ac1;
+  --bs-btn-hover-border-color: #075ac1;
+}
+.form-control,
+.form-select {
+  padding: 0.7rem 0.85rem;
+  border-color: #d4e0ee;
+  color: #21354e;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+.form-control:focus,
+.form-select:focus {
+  border-color: #6ab0ff;
+  box-shadow: 0 0 0 3px #0873ec20;
+}
+.text-muted {
+  color: #60748d !important;
+}
+.alert {
+  border-radius: 8px;
+}
+.skip-link {
+  position: fixed;
+  left: 1rem;
+  top: -80px;
+  z-index: 100;
+  padding: 1rem;
+  background: white;
+}
+.skip-link:focus {
+  top: 1rem;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation-duration: 0.01ms !important;
+  }
+}
