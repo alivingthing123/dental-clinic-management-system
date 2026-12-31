@@ -4,7 +4,7 @@ One application combines the Han Thae patient, appointment, queue and account sy
 
 ## Start
 
-Java 21 or later is required. Double-click `start.cmd`, then open **http://localhost:8082**. The backend serves the compiled frontend, so Node and MySQL are not needed for this option.
+Java 21 or later is required. Double-click `start.cmd`, then open **http://localhost:8081**. The backend serves the compiled frontend, so Node and MySQL are not needed for this option.
 
 On the first visit, create your administrator. Add doctors and receptionists in **Team & access**. Each person signs in with their own account. There is no separate DCM role selector or second login.
 
@@ -39,7 +39,7 @@ start-mysql.cmd Run the packaged app using configured MySQL
 build.cmd      Rebuild frontend, run checks and package the backend
 ```
 
-For frontend development, run `npm ci` and `npm run dev` in `frontend/`. Vite proxies `/api` to port 8082. Start the backend separately with `start.cmd`.
+For frontend development, run `npm ci` and `npm run dev` in `frontend/`. Vite proxies `/api` to port 8081. Start the backend separately with `start.cmd`.
 
 For backend development, run `mvnw.cmd test` or `mvnw.cmd spring-boot:run -Dspring-boot.run.profiles=local` inside `backend/`. Tests use the `test` profile and an isolated in-memory H2 database.
 
