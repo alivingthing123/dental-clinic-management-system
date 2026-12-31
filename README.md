@@ -1,6 +1,6 @@
 # Combined Dental Clinic
 
-One application combines the Han Thae patient, appointment, queue and account system with DCM consultations, medical records, prescriptions, treatments, medicines and invoices.
+One application combines the patient, appointment, queue and account system with DCM consultations, medical records, prescriptions, treatments, medicines and invoices.
 
 ## Start
 
