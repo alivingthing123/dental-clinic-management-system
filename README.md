@@ -28,6 +28,12 @@ To use MySQL instead, set `DB_URL`, `DB_USER` and `DB_PASSWORD` in the terminal 
 
 Migrating both original databases requires mapping patient, staff and appointment IDs before importing clinical records. Do not copy tables between them without reconciling those relationships. No automatic data migration is included.
 
+## Screenshots & ER Diagram
+
+![Dashboard](docs/screenshots/dashboard.png)
+![Queue](docs/screenshots/queue.png)
+![ER Diagram](docs/screenshots/er-diagram.png)
+![Invoices](docs/screenshots/invoices.png)
 ## Source
 
 ```text
